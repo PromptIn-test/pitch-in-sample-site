@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maple Street Bakery: prices</title>
+  <style>
+    @page { size: letter portrait; margin: 0.75in; }
+    body {
+      margin: 0 auto;
+      max-width: 6.5in;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #000;
+      background: #fff;
+      padding: 0.5in 0;
+    }
+    h1 {
+      font-size: 28pt;
+      text-align: center;
+      margin: 0 0 0.3in;
+      font-weight: bold;
+    }
+    h2 {
+      font-size: 16pt;
+      margin: 0.25in 0 0.1in;
+      padding-bottom: 0.04in;
+      border-bottom: 1px solid #000;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13pt;
+      padding: 0.04in 0;
+    }
+    li .price {
+      font-variant-numeric: tabular-nums;
+    }
+    .note {
+      margin-top: 0.3in;
+      font-size: 10pt;
+      text-align: center;
+    }
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+        color: #000;
+        background: #fff;
+      }
+      h2 { page-break-after: avoid; }
+      li { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Maple Street Bakery: prices</h1>
+
+  <h2>Bread</h2>
+  <ul>
+    <li><span>Country sourdough</span><span class="price">$9.00</span></li>
+    <li><span>Seeded rye</span><span class="price">$9.50</span></li>
+    <li><span>Baguette</span><span class="price">$4.00</span></li>
+    <li><span>Whole wheat sandwich loaf</span><span class="price">$7.50</span></li>
+  </ul>
+
+  <h2>Pastry</h2>
+  <ul>
+    <li><span>Butter croissant</span><span class="price">$3.75</span></li>
+    <li><span>Pain au chocolat</span><span class="price">$4.25</span></li>
+    <li><span>Morning bun</span><span class="price">$4.50</span></li>
+    <li><span>Butter tart</span><span class="price">$3.50</span></li>
+  </ul>
+
+  <h2>Cakes and cookies</h2>
+  <ul>
+    <li><span>Maple pecan scone</span><span class="price">$3.75</span></li>
+    <li><span>Oatmeal cookie</span><span class="price">$2.50</span></li>
+    <li><span>Carrot cake slice</span><span class="price">$5.50</span></li>
+    <li><span>Lemon loaf</span><span class="price">$14.00</span></li>
+  </ul>
+
+  <p class="note">All prices in Canadian dollars.</p>
+</body>
+</html>
