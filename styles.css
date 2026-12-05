@@ -122,3 +122,46 @@ main {
   flex-shrink: 0;
   font-weight: 700;
 }
+
+.order-form p {
+  margin: 0 0 16px;
+}
+
+.order-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form input[type="tel"],
+.order-form input[type="date"],
+.order-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #c9b497;
+  border-radius: 4px;
+}
+
+.order-form button {
+  padding: 12px 24px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: #7a4b2a;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.order-form button:hover,
+.order-form button:focus-visible {
+  background: #5e3820;
+}
