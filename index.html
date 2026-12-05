@@ -35,7 +35,40 @@
 
       <section id="order">
         <h2>Order ahead</h2>
-        <p>Call the shop the day before, before noon.</p>
+        <p>Send us your order and pickup date, or call the shop the day before, before noon.</p>
+        <p><a href="menu.html">See the menu</a></p>
+
+        <!-- OWNER: replace YOUR_FORM_ID below with your Web3Forms access key.
+             Get it free at https://web3forms.com: enter the bakery's order email,
+             click the link in the verification email, then copy the key they send you. -->
+        <form class="order-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_FORM_ID">
+          <input type="hidden" name="subject" value="New order-ahead request">
+          <!-- Honeypot spam protection: people never see or fill this -->
+          <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
+          <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+          </p>
+          <p>
+            <label for="pickup">Pickup date</label>
+            <input type="date" id="pickup" name="pickup_date">
+          </p>
+          <p>
+            <label for="order-details">Your order</label>
+            <textarea id="order-details" name="order" rows="5" required></textarea>
+          </p>
+          <button type="submit">Send order</button>
+        </form>
       </section>
     </main>
 
