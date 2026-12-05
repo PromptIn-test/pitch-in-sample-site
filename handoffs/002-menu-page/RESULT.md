@@ -2,7 +2,7 @@
 Hand-off: 002-menu-page
 Status: done
 Model: haiku
-Run time: 3 min
+Run time: 1 min
 
 ## What I did
 Added `menu.html` with the same header, nav and footer as the other pages, a title containing "Menu", and one `<h2>` per section (Bread, Pastry, Cakes and cookies) in the order of `context/menu.md`. Each of the 12 items shows its name, description and price as `$X.XX`. Added a "Menu" link right after "Home" in the nav of `index.html`, `about.html` and `menu.html`. Added the menu styles (list rows that wrap on narrow screens) to the existing `styles.css`, with no new files.
